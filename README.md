@@ -152,9 +152,6 @@ No. Buildings work in game without baking.
 **How do I hide the yellow markers?**
 Turn off **Show Loot Markers**. They are never visible in game.
 
-**Was AI used to make this asset?**
-Yes. The models, textures, Blueprints and this documentation were made with an AI assistant.
-
 ## Support and license
 
 - Questions and bug reports: open an issue in this repository.
